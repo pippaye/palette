@@ -1,0 +1,9 @@
+{
+  "name": "palette",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:palette": "bun run scripts/build-palette.ts",
+    "build:palette:watch": "bun run --watch scripts/build-palette.ts"
+  }
+}
